@@ -340,43 +340,50 @@ url = "https://github.com/tamasfe/taplo/releases/download/0.10.0/taplo-windows-x
 url_api = "https://api.github.com/repos/tamasfe/taplo/releases/assets/257323062"
 
 [[tools.vale]]
-version = "3.15.2"
+version = "3.34.0"
 backend = "aqua:errata-ai/vale"
 
 [tools.vale."platforms.linux-arm64"]
-checksum = "sha256:e8240a3304e2c07b0476d30423f241a80296865cf6d2b78b128fb7e4e14cbb69"
-url = "https://github.com/vale-cli/vale/releases/download/v3.15.2/vale_3.15.2_Linux_arm64.tar.gz"
-url_api = "https://api.github.com/repos/vale-cli/vale/releases/assets/487374111"
+checksum = "sha256:7dae0240d9e0d7ae78be7f3c7f0e18cc919791fb58f21b0a65f981c8b7057353"
+checksum_source = "mise-versions"
+url = "https://github.com/vale-cli/vale/releases/download/v3.34.0/vale_3.34.0_Linux_arm64.tar.gz"
+url_api = "https://api.github.com/repos/vale-cli/vale/releases/assets/985796194"
 
 [tools.vale."platforms.linux-arm64-musl"]
-checksum = "sha256:e8240a3304e2c07b0476d30423f241a80296865cf6d2b78b128fb7e4e14cbb69"
-url = "https://github.com/vale-cli/vale/releases/download/v3.15.2/vale_3.15.2_Linux_arm64.tar.gz"
-url_api = "https://api.github.com/repos/vale-cli/vale/releases/assets/487374111"
+checksum = "sha256:7dae0240d9e0d7ae78be7f3c7f0e18cc919791fb58f21b0a65f981c8b7057353"
+checksum_source = "mise-versions"
+url = "https://github.com/vale-cli/vale/releases/download/v3.34.0/vale_3.34.0_Linux_arm64.tar.gz"
+url_api = "https://api.github.com/repos/vale-cli/vale/releases/assets/985796194"
 
 [tools.vale."platforms.linux-x64"]
-checksum = "sha256:fc72e64454d6bd7af91905d4faebbf411bae3eec17bb572f4101311212bc0d9e"
-url = "https://github.com/vale-cli/vale/releases/download/v3.15.2/vale_3.15.2_Linux_64-bit.tar.gz"
-url_api = "https://api.github.com/repos/vale-cli/vale/releases/assets/487374110"
+checksum = "sha256:1d87129c8880debaef220c3df3262a9f587830669a65d5adca6b9d790d6be708"
+checksum_source = "mise-versions"
+url = "https://github.com/vale-cli/vale/releases/download/v3.34.0/vale_3.34.0_Linux_64-bit.tar.gz"
+url_api = "https://api.github.com/repos/vale-cli/vale/releases/assets/985796195"
 
 [tools.vale."platforms.linux-x64-musl"]
-checksum = "sha256:fc72e64454d6bd7af91905d4faebbf411bae3eec17bb572f4101311212bc0d9e"
-url = "https://github.com/vale-cli/vale/releases/download/v3.15.2/vale_3.15.2_Linux_64-bit.tar.gz"
-url_api = "https://api.github.com/repos/vale-cli/vale/releases/assets/487374110"
+checksum = "sha256:1d87129c8880debaef220c3df3262a9f587830669a65d5adca6b9d790d6be708"
+checksum_source = "mise-versions"
+url = "https://github.com/vale-cli/vale/releases/download/v3.34.0/vale_3.34.0_Linux_64-bit.tar.gz"
+url_api = "https://api.github.com/repos/vale-cli/vale/releases/assets/985796195"
 
 [tools.vale."platforms.macos-arm64"]
-checksum = "sha256:d3f613ff9226935ace08895fc8557206f309cdbd3a81881d86b6ab5b8b408757"
-url = "https://github.com/vale-cli/vale/releases/download/v3.15.2/vale_3.15.2_macOS_arm64.tar.gz"
-url_api = "https://api.github.com/repos/vale-cli/vale/releases/assets/487374113"
+checksum = "sha256:8497cd16a3783761053b30da5a5656c79c4fd633661eb70484ed2277a09f577a"
+checksum_source = "mise-versions"
+url = "https://github.com/vale-cli/vale/releases/download/v3.34.0/vale_3.34.0_macOS_arm64.tar.gz"
+url_api = "https://api.github.com/repos/vale-cli/vale/releases/assets/985796193"
 
 [tools.vale."platforms.macos-x64"]
-checksum = "sha256:5d56b292f1612758f6d9e8d735dd739aec4e475830d0ba8c1e0ef7d8f08fa198"
-url = "https://github.com/vale-cli/vale/releases/download/v3.15.2/vale_3.15.2_macOS_64-bit.tar.gz"
-url_api = "https://api.github.com/repos/vale-cli/vale/releases/assets/487374108"
+checksum = "sha256:be0643d36ff260d3398246cdae4392bd53e287575ae4e49cd48912e4210e8e6c"
+checksum_source = "mise-versions"
+url = "https://github.com/vale-cli/vale/releases/download/v3.34.0/vale_3.34.0_macOS_64-bit.tar.gz"
+url_api = "https://api.github.com/repos/vale-cli/vale/releases/assets/985796192"
 
 [tools.vale."platforms.windows-x64"]
-checksum = "sha256:062834458ab700ffb3a9fbb02099762efc9f48a62e1a88b835674d729af03ddc"
-url = "https://github.com/vale-cli/vale/releases/download/v3.15.2/vale_3.15.2_Windows_64-bit.zip"
-url_api = "https://api.github.com/repos/vale-cli/vale/releases/assets/487374128"
+checksum = "sha256:27d8e1c380912f20e03798082464b641a3957e3be86c99009fcfa0fcc6ac9975"
+checksum_source = "mise-versions"
+url = "https://github.com/vale-cli/vale/releases/download/v3.34.0/vale_3.34.0_Windows_64-bit.zip"
+url_api = "https://api.github.com/repos/vale-cli/vale/releases/assets/985796297"
 
 [[tools.yamllint]]
 version = "1.38.0"
